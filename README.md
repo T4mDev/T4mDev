@@ -39,9 +39,6 @@ When I'm not building web applications, I love bridging the gap between software
 
 ---
 
-### `~/tech-stack`
-
-*(Styled in Royal Blue & Dark Slate to keep things clean)*
 
 #### **Languages**
 ![Java](https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=3B82F6)
